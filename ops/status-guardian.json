@@ -2,10 +2,10 @@
  "schema": "curb.sharing.status/1",
  "role": "guardian",
  "holder": "fc34c757b3b0-7",
- "heartbeatAt": 1796309849,
- "ok": false,
- "lastOkAt": 1796200918,
- "failingSince": 1796309849,
+ "heartbeatAt": 1796310376,
+ "ok": true,
+ "lastOkAt": 1796310376,
+ "failingSince": null,
  "guardian": "0xfe56bd7e9ef85106a62b958053ee2bd44681cca3",
  "chainId": "8453",
  "distributorFactory": "0x3ebccb246ba77d21a8a1f084caf590c74fbc63b8",
@@ -13,9 +13,7 @@
  "checked": 0,
  "vetoed": 0,
  "owed": 0,
- "passMs": 303560,
- "errors": [
-  "history scans behind the safe head 65595376: the role events through 65160016 (435360 blocks left), the bound distributors on provider a through 65062016 (533360 blocks left), the bound distributors on provider b through 65062016 (533360 blocks left); the next pass reads on from there"
- ],
- "signature": "0x4e69bec873ff14ffa03b96ad85964602b74f18f2601928bab37cce58458e48054ea606c37c9b39fac0e03d54ea5a2c391e0189a094e94ddbd7e915e627bac3941c"
+ "passMs": 221240,
+ "errors": [],
+ "signature": "0x2a3e1c579708c0d78fbe93d679022127c701707bb8e6f8dc1e88bab4291faacf1a3ad6d33e5f2948b6179b149222b89de1165d6964b35a10f56e7cb54c163c5e1b"
 }
