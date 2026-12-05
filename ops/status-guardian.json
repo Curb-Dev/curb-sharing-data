@@ -2,20 +2,18 @@
  "schema": "curb.sharing.status/1",
  "role": "guardian",
  "holder": "fc34c757b3b0-7",
- "heartbeatAt": 1796473420,
- "ok": false,
- "lastOkAt": 1796473237,
- "failingSince": 1796473420,
+ "heartbeatAt": 1796474182,
+ "ok": true,
+ "lastOkAt": 1796474182,
+ "failingSince": null,
  "guardian": "0xfe56bd7e9ef85106a62b958053ee2bd44681cca3",
  "chainId": "8453",
  "distributorFactory": "0x3ebccb246ba77d21a8a1f084caf590c74fbc63b8",
- "balanceWei": null,
+ "balanceWei": "1500000000000000",
  "checked": 0,
  "vetoed": 0,
  "owed": 0,
- "passMs": 65921,
- "errors": [
-  "LogWindowError: provider a: eth_getLogs refused 8 times in a row (blocks 66409458..66410457): invalid params"
- ],
- "signature": "0xc5ab2a232b2e425efcc8d949029b4339e083bacbc8b6a7a190694c465c9b48a333e806de57481265692ab31f05d4be3a61339b33bc5e1f1f2a8c2df14a9714821c"
+ "passMs": 81836,
+ "errors": [],
+ "signature": "0x6a1f1c40653ebe6a72957adda07a50e0a414d7d82c6558249f947a782c421f3c3de89fde70b734b3ee65046ede26dc06fb05ca5971349598d0c1aad06660078c1b"
 }
