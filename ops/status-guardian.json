@@ -2,20 +2,18 @@
  "schema": "curb.sharing.status/1",
  "role": "guardian",
  "holder": "92be0167cb1f-7",
- "heartbeatAt": 1797702865,
- "ok": false,
- "lastOkAt": 1797702749,
- "failingSince": 1797702865,
+ "heartbeatAt": 1797702989,
+ "ok": true,
+ "lastOkAt": 1797702989,
+ "failingSince": null,
  "guardian": "0xfe56bd7e9ef85106a62b958053ee2bd44681cca3",
  "chainId": "8453",
  "distributorFactory": "0x3ebccb246ba77d21a8a1f084caf590c74fbc63b8",
- "balanceWei": null,
+ "balanceWei": "1500000000000000",
  "checked": 0,
  "vetoed": 0,
  "owed": 0,
- "passMs": 2151,
- "errors": [
-  "LogWindowError: provider b: eth_getLogs refused a 1-block window (range, blocks 72562377..72562377): block range extends beyond current head block: requested 72562377, head 72562364"
- ],
- "signature": "0xb9efa9610b9cd7d248ba9150c7b7b24287b91d1c12a4b9f53cd4886098de00f0563c9c218846bdcde2a3deb0dfe4f294e270f9a45793237a3ea66ef5d678f3cb1b"
+ "passMs": 6060,
+ "errors": [],
+ "signature": "0x67c3365afc24ef7a36cf665a5e397d7903bff64750f7d155df17f653e8af027b7ce29e625b247c0b7388a54eddd0f7d73fc12afe80ae31aba49a7251e0c600dc1b"
 }
