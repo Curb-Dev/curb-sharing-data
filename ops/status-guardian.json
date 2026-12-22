@@ -2,9 +2,9 @@
  "schema": "curb.sharing.status/1",
  "role": "guardian",
  "holder": "92be0167cb1f-7",
- "heartbeatAt": 1797905601,
+ "heartbeatAt": 1797906563,
  "ok": true,
- "lastOkAt": 1797905601,
+ "lastOkAt": 1797906563,
  "failingSince": null,
  "guardian": "0xfe56bd7e9ef85106a62b958053ee2bd44681cca3",
  "chainId": "8453",
@@ -13,7 +13,7 @@
  "checked": 0,
  "vetoed": 0,
  "owed": 0,
- "passMs": 3711,
+ "passMs": 6047,
  "errors": [],
- "signature": "0xab4fc3e2ef00eb8f0fcebc630bb41379b070660cd484b7091fc4615d5b5ee55b62c530046769409c3bc925ec56bbdf5d15badf15aa42b850a0a8ffd13d04a6111b"
+ "signature": "0x80c74db64ea802dbfb2ebe8d829337fe1f8beb78c540e65f9730d69c3851fe0e032e53c285e2c7916fa461ebb5382edb90f6550b8e897d0306c3a835143733711b"
 }
