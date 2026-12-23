@@ -2,18 +2,20 @@
  "schema": "curb.sharing.status/1",
  "role": "guardian",
  "holder": "92be0167cb1f-7",
- "heartbeatAt": 1798052385,
- "ok": true,
- "lastOkAt": 1798052385,
- "failingSince": null,
+ "heartbeatAt": 1798053466,
+ "ok": false,
+ "lastOkAt": 1798053283,
+ "failingSince": 1798053466,
  "guardian": "0xfe56bd7e9ef85106a62b958053ee2bd44681cca3",
  "chainId": "8453",
  "distributorFactory": "0x3ebccb246ba77d21a8a1f084caf590c74fbc63b8",
- "balanceWei": "1500000000000000",
+ "balanceWei": null,
  "checked": 0,
  "vetoed": 0,
  "owed": 0,
- "passMs": 5414,
- "errors": [],
- "signature": "0xda473b0977b7be19f1035e0cf06089c077959d4961919c31c31720722e6b21be01a54eb87ec4ae97943e6a1b444fd3a9325eef9e87a0bf86a0d39343f97a947a1c"
+ "passMs": 126908,
+ "errors": [
+  "RpcError: eth_getBlockByNumber: fetch failed"
+ ],
+ "signature": "0x53e73a8e91a48d43ea0bc7186a48ec534cd7768dbc6bbeb9fd24179129945cac475cb24cee3c2ad0fc7aa50010e2277b428c2a204edf0b4470bf38ee1ce89e371c"
 }
