@@ -1,18 +1,18 @@
 {
  "schema": "curb.sharing.status/1",
  "role": "standby",
- "holder": "gha-52465359337-1",
- "heartbeatAt": 1798526049,
+ "holder": "gha-52468033400-1",
+ "heartbeatAt": 1798527210,
  "ok": true,
- "lastOkAt": 1798526049,
+ "lastOkAt": 1798527210,
  "failingSince": null,
  "actions": [],
  "notes": [
   "no primary heartbeat at all; standby acts"
  ],
  "errors": [],
- "latest": "76678351",
- "safe": "76677751",
+ "latest": "76684159",
+ "safe": "76683710",
  "frozen": false,
  "distributors": 0,
  "keys": {
